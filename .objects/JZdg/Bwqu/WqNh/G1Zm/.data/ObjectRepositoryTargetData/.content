@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J5CPQEvXjUmzVEm_vXzdfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="e74fa882-13ab-45c4-8521-733b4da3861e" CvType="AnyWordGroup" DesignTimeRectangle="204, 254, 50, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='wob_tm' tag='SPAN' /&gt;" Guid="150f9380-2986-4e47-9da8-df8df171aeb6" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Tomorrow&amp;apos;s weather in Alawwa in degrees Celsius - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e74fa882-13ab-45c4-8521-733b4da3861e" CvTextArea="202, 263, 101, 40" CvTextArgument="32 °C °F" CvType="Text" DesignTimeRectangle="204, 256, 99, 56" FuzzySelectorArgument="&lt;webctrl type='' parentid='wob_wc' tag='DIV' class='' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='32°C°F' /&gt;" Guid="20859cc0-f13f-4dea-a37a-9cd47db25f69" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9c177a1febe1fb0f0deea1b4a1a92cd6.png" xmlns="">0RQjfVs3XAkK9smcbgB4irg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,6 @@
+{
+  "Name": "Robot 1  Clothing Consultant",
+  "ProjectType": "Process",
+  "Description": "Recommend clothing items based on the weather and the temperature",
+  "MainFile": "Main.xaml"
+}

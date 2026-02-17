@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TEXTAREA APjFqb",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "OQXQxVcvcUSUWWojiVuL4g",
+  "Reference": "wb9XPyFVT0uoWrBgfc1Wqg/OQXQxVcvcUSUWWojiVuL4g",
+  "ParentRef": "wb9XPyFVT0uoWrBgfc1Wqg/WqNh-3_IrkiLYYc0q2eWMA",
+  "Created": "2026-01-26T17:30:38.0517323Z",
+  "Updated": "2026-01-26T17:30:38.0517323Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
